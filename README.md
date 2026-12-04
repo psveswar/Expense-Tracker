@@ -30,7 +30,7 @@ A Python-based desktop application that helps users manage their personal financ
 
 1. Clone this repository:
 
-   git clone https://github.com/YOUR-USERNAME/Expense-Tracker.git
+   git clone https://github.com/psveswar/Expense-Tracker.git
 
 2. Navigate to the project folder:
 
