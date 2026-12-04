@@ -2,6 +2,12 @@
 
 A browser-based expense tracker converted from a Tkinter desktop project into a Streamlit web app.
 
+# Personal Expense Tracker
+
+A Streamlit-based personal finance management application built using Python and SQLite.
+
+**Live Demo:** https://expense-tracker-femsimvxxyvtjqedt8tsja.streamlit.app/
+
 ## Features
 - User registration, login, and recovery-answer password reset
 - Password and recovery-answer hashing using PBKDF2-HMAC-SHA256
